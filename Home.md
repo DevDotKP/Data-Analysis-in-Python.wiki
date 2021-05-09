@@ -1,6 +1,14 @@
 Welcome to the Data-Analysis-in-Python wiki!
 
-# PREREQUISITES
+
+Index
+
+[Prerequisites](1)
+
+
+
+
+# 1. PREREQUISITES
  > Python package:
   - Install Python from https://www.python.org/downloads/
  > IDE
