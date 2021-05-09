@@ -3,7 +3,8 @@ Welcome to the Data-Analysis-in-Python wiki!
 
 Index
 
-[Prerequisites](#prerequisites)
+- [Prerequisites](#prerequisites)
+- [Good to have](#good-to-have)
 
 
 
