@@ -1,4 +1,4 @@
-#INDEX
+# INDEX
 
 - [What is Pandas](#what-is-pandas)
 - [Handling missing data with Pandas](#handling-missing-data)
