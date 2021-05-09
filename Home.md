@@ -5,8 +5,7 @@ Index
 
 - [Prerequisites](#prerequisites)
 - [Good to have](#good-to-have)
-- [Pandas basics](#pandas-basics)
- - [Handling missing data with Pandas](#handling-missing-data)
+- [Pandas basics](#what-is-pandas)
 
 
 
