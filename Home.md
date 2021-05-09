@@ -3,7 +3,7 @@ Welcome to the Data-Analysis-in-Python wiki!
 
 Index
 
-[Prerequisites](1)
+[Prerequisites](prerequisites)
 
 
 
