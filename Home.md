@@ -5,7 +5,7 @@ Index
 
 - [Prerequisites](#prerequisites)
 - [Good to have](#good-to-have)
-- [Pandas basics](#what-is-pandas)
+- [[Pandas basics | Pandas#what-is-pandas]]
 
 
 
